@@ -1,0 +1,167 @@
+/* ============ About page ============ */
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 360px 600px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px 60px 80px;
+  gap: 40px;
+}
+
+.about-hero h1 { font-size: 48px; font-weight: 600; }
+
+.about-hero p {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--ink-75);
+  margin-top: 24px;
+}
+
+.about-hero .hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* Story + stats */
+.story-stats {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 100px;
+  padding: 80px 100px 80px 80px;
+}
+
+.story-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.story-label .dash { width: 40px; height: 2px; background: var(--red); }
+
+.story p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--ink-75);
+  margin-bottom: 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 238px));
+  gap: 27px;
+  align-content: start;
+}
+
+.stat {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  min-height: 156px;
+}
+
+.stat-rule { width: 32px; height: 2px; background: var(--red); margin-bottom: 16px; }
+.stat .num { font-size: 36px; font-weight: 800; color: var(--ink); }
+.stat .label { font-size: 14px; color: var(--ink-50); margin-top: 12px; }
+
+/* MVV */
+.mvv {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding: 20px 100px 100px 80px;
+}
+
+.mvv-card {
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 16px;
+  padding: 40px;
+  min-height: 275px;
+}
+
+.mvv-rule { width: 60px; height: 3px; background: var(--red); margin-bottom: 24px; }
+.mvv-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 22px; }
+.mvv-card p { font-size: 15px; line-height: 1.6; color: var(--ink-75); max-width: 260px; }
+
+/* Team */
+.team { padding: 40px 100px 60px 80px; }
+
+.team-heading h2 { font-size: 32px; font-weight: 600; }
+.team-rule { width: 100px; height: 3px; background: var(--red); margin-top: 14px; }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+}
+
+.member { text-align: center; }
+
+.member img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  margin: 0 auto 24px;
+}
+
+.member h3 { font-size: 18px; font-weight: 600; }
+.member p { font-size: 14px; color: var(--ink-50); margin-top: 7px; }
+.member-rule { display: block; width: 32px; height: 1px; background: var(--red); margin: 14px auto 0; }
+
+/* CTA */
+.about-cta { padding: 40px 100px 100px 80px; }
+
+/* ============ Responsive ============ */
+@media (max-width: 1250px) {
+  .about-hero { grid-template-columns: 1fr 1.4fr; padding: 60px 48px 40px; }
+  .story-stats { grid-template-columns: 1fr 1fr; gap: 48px; padding: 48px; }
+  .mvv { padding: 0 48px 60px; gap: 20px; }
+  .team { padding: 20px 48px 40px; }
+  .about-cta { padding: 20px 48px 80px; }
+}
+
+@media (max-width: 1024px) {
+  .story-stats { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
+  .mvv { grid-template-columns: 1fr; }
+  .mvv-card { min-height: 0; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; }
+}
+
+@media (max-width: 860px) {
+  /* per Figma about-mobile frame */
+  .about-hero {
+    grid-template-columns: 1fr;
+    padding: 24px 20px 8px;
+    gap: 24px;
+  }
+  .about-hero h1 { font-size: 32px; }
+  .about-hero p { font-size: 16px; margin-top: 14px; }
+  .about-hero .hero-img { height: 200px; border-radius: 12px; }
+
+  .story-stats { padding: 24px 20px; gap: 36px; }
+  .story p { font-size: 15px; }
+
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stat { padding: 24px; min-height: 0; }
+  .stat .num { font-size: 28px; }
+
+  .mvv { padding: 0 20px 40px; gap: 14px; }
+  .mvv-card { padding: 28px 24px; }
+  .mvv-card p { max-width: none; }
+
+  .team { padding: 8px 20px 24px; }
+  .team-heading h2 { font-size: 24px; }
+  .team-grid { margin-top: 36px; }
+  .member img { width: 120px; height: 120px; }
+  .member h3 { font-size: 15px; }
+  .member p { font-size: 12.5px; }
+
+  .about-cta { padding: 16px 20px 56px; }
+}

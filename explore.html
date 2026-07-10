@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore XTA — Full Drone Lineup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/explore.css" />
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="XTA" /></a>
+    <div class="nav-center">
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#" data-dropdown-toggle>Categories</a>
+        <a href="explore.html" class="active">Explore</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <img class="nav-search" src="images/search.svg" alt="Search" />
+    </div>
+    <a href="explore.html" class="btn btn-glass">Visit Store</a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div class="dropdown-panel">
+      <div class="dropdown-bg"></div>
+      <div class="dropdown-inner">
+        <div class="dropdown-col">
+          <h4>Agro</h4>
+          <a href="explore.html">AgroX20</a>
+          <a href="explore.html">AgroX60</a>
+          <a href="explore.html">AgroX100</a>
+        </div>
+        <div class="dropdown-col">
+          <h4>Iris</h4>
+          <a href="explore.html">IRIS Mini</a>
+          <a href="explore.html">IRIS Pro</a>
+        </div>
+        <div class="dropdown-col">
+          <h4>Ether</h4>
+          <a href="explore.html">ETHER V1</a>
+        </div>
+        <div class="dropdown-col">
+          <h4>Vista</h4>
+          <span class="soon">Coming soon</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <div class="mm-top">
+      <img src="images/logo.svg" alt="XTA" />
+      <button class="mm-close" aria-label="Close">×</button>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Categories</a>
+      <a href="explore.html" class="active">Explore</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="explore.html" class="mm-store">Visit Store</a>
+  </div>
+
+  <div class="rail-layout">
+    <aside class="rail">
+      <div class="socials">
+        <a href="#">Tw</a>
+        <a href="#">In</a>
+        <a href="#">Fb</a>
+      </div>
+    </aside>
+
+    <main class="rail-content">
+      <!-- Hero -->
+      <section class="explore-hero">
+        <div class="hero-text">
+          <h1>Explore XTA</h1>
+          <div class="title-rule"></div>
+          <p>Discover the full XTA drone lineup — built to perform, designed to scale.</p>
+        </div>
+        <img class="hero-img" src="images/hero-drone.png" alt="XTA drone lineup" />
+      </section>
+
+      <!-- Filters -->
+      <section class="filters">
+        <div class="tabs">
+          <button class="pill active" data-filter="all">All</button>
+          <button class="pill" data-filter="agro">AGRO</button>
+          <button class="pill" data-filter="iris">IRIS</button>
+          <button class="pill" data-filter="ether">ETHER</button>
+          <button class="pill" data-filter="vista">VISTA</button>
+        </div>
+        <div class="sort">
+          <span>Sort:</span> <strong>Featured</strong>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="#121316" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </section>
+
+      <!-- Product grid -->
+      <section class="product-grid">
+        <article class="product-card" data-cat="agro">
+          <div class="image-area">
+            <span class="num">001</span>
+            <img src="images/prod-agrox60.png" alt="AgroX60" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>AgroX60</h3>
+            <p class="cat">Precision Agri</p>
+            <ul class="specs">
+              <li>10kg Payload</li>
+              <li>35min Flight Time</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="agro">
+          <div class="image-area">
+            <span class="num">002</span>
+            <img src="images/prod-agrox20.png" alt="AgroX20" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>AgroX20</h3>
+            <p class="cat">Compact Agri</p>
+            <ul class="specs">
+              <li>5kg Payload</li>
+              <li>25min Flight Time</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="agro">
+          <div class="image-area">
+            <span class="num">003</span>
+            <img src="images/prod-agrox100.png" alt="AgroX100" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>AgroX100</h3>
+            <p class="cat">Industrial Agri</p>
+            <ul class="specs">
+              <li>20kg Payload</li>
+              <li>45min Flight Time</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="iris">
+          <div class="image-area">
+            <span class="num">004</span>
+            <img src="images/prod-irismini.png" alt="IRIS Mini" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>IRIS Mini</h3>
+            <p class="cat">Scouting</p>
+            <ul class="specs">
+              <li>4K Survey Cam</li>
+              <li>30min Flight Time</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="iris">
+          <div class="image-area">
+            <span class="num">005</span>
+            <img src="images/prod-irispro.png" alt="IRIS Pro" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>IRIS Pro</h3>
+            <p class="cat">Mapping</p>
+            <ul class="specs">
+              <li>Multispectral Sen</li>
+              <li>40min Flight Time</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="ether">
+          <div class="image-area">
+            <span class="num">006</span>
+            <img src="images/prod-etherv1.png" alt="ETHER V1" />
+          </div>
+          <div class="card-content">
+            <div class="card-rule"></div>
+            <h3>ETHER V1</h3>
+            <p class="cat">Logistics</p>
+            <ul class="specs">
+              <li>Autonomous Nav</li>
+              <li>15km Range</li>
+            </ul>
+            <a class="details" href="#">View Details →</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Spotlight -->
+      <section class="spotlight">
+        <div class="spot-text">
+          <span class="eyebrow">Featured</span>
+          <span class="ghost-num">01</span>
+          <h2>AgroX60 — Precision Agriculture Drone</h2>
+          <div class="chips">
+            <span>Max Payload: 10kg</span>
+            <span>Flight Time: 35min</span>
+            <span>Coverage: 40ac/hr</span>
+          </div>
+          <a href="#" class="btn btn-red">Explore Specs</a>
+        </div>
+        <img class="spot-img" src="images/spotlight-drone.png" alt="AgroX60 in flight" />
+      </section>
+
+      <!-- News / events -->
+      <section class="explore-news">
+        <div class="news-strip">
+          <div class="news-card">
+            <span class="eyebrow">Events</span>
+            <h3>XTA FLYCART LAUNCH</h3>
+            <p>Join us in Lagos for the reveal of our new autonomous delivery fleet.</p>
+            <a class="read-more" href="#">Read More...</a>
+          </div>
+          <div class="news-with-image">
+            <div class="news-card">
+              <span class="eyebrow">News</span>
+              <h3>MEET XTA AGROX60 V1</h3>
+              <p>AgroX60 version 1 has officially been certified for commercial operations across Africa.</p>
+              <a class="read-more" href="#">Read More...</a>
+            </div>
+            <img class="thumb" src="images/news-drone.png" alt="AgroX60 V1" />
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
